@@ -206,7 +206,6 @@
         (ok true)
     )
 )
-
 ;; Publish manuscript (automated based on reviews) with optional timestamp
 (define-public (publish-manuscript (manuscript-id uint) (timestamp (optional uint)))
     (let ((manuscript-data (unwrap! (map-get? manuscripts { manuscript-id: manuscript-id }) ERR-MANUSCRIPT-NOT-FOUND))
