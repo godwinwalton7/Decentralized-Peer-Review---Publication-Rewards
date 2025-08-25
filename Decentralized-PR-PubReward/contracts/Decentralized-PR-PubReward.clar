@@ -152,7 +152,6 @@
         (ok true)
     )
 )
-
 ;; Submit a review with optional timestamp
 (define-public (submit-review 
     (manuscript-id uint)
