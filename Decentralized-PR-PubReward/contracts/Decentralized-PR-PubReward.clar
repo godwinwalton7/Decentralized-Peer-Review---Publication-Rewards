@@ -80,7 +80,6 @@
 (define-private (increment-timestamp)
     (var-set global-timestamp (+ (var-get global-timestamp) u1))
 )
-
 ;; Get current timestamp
 (define-read-only (get-current-timestamp)
     (var-get global-timestamp)
