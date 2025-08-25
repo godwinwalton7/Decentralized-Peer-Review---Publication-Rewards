@@ -264,7 +264,6 @@
         (ok true)
     )
 )
-
 ;; Batch register multiple reviewers (admin function)
 (define-public (batch-register-reviewers (reviewers-list (list 50 principal)) (timestamp (optional uint)))
     (begin
