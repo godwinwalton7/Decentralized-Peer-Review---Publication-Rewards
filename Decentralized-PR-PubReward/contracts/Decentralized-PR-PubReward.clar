@@ -129,7 +129,6 @@
         (ok manuscript-id)
     )
 )
-
 ;; Assign reviewers to a manuscript (only contract owner can do this initially)
 (define-public (assign-reviewers 
     (manuscript-id uint)
