@@ -101,7 +101,6 @@
         (ok true)
     )
 )
-
 ;; Submit a manuscript with optional timestamp
 (define-public (submit-manuscript 
     (title (string-ascii 200))
