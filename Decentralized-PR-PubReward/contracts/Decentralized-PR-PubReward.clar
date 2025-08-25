@@ -303,7 +303,6 @@
 (define-read-only (get-manuscript (manuscript-id uint))
     (map-get? manuscripts { manuscript-id: manuscript-id })
 )
-
 ;; Get review details
 (define-read-only (get-review (manuscript-id uint) (reviewer principal))
     (map-get? reviews { manuscript-id: manuscript-id, reviewer: reviewer })
