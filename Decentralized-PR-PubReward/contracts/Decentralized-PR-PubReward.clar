@@ -274,7 +274,6 @@
         (ok true)
     )
 )
-
 ;; Internal function for batch registration
 (define-private (register-reviewer-internal (reviewer principal) (reg-time uint))
     (map-set reviewers
