@@ -244,7 +244,6 @@
         )
     )
 )
-
 ;; Claim reviewer rewards
 (define-public (claim-reviewer-reward (manuscript-id uint))
     (let ((reviewer tx-sender)
