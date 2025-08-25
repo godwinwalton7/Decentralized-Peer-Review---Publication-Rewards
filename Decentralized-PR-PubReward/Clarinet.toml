@@ -1,0 +1,19 @@
+[project]
+name = 'Decentralized-PR-PubReward'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Decentralized-PR-PubReward]
+path = 'contracts/Decentralized-PR-PubReward.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
