@@ -76,7 +76,6 @@
 (define-data-var total-manuscripts uint u0)
 (define-data-var total-published uint u0)
 (define-data-var global-timestamp uint u0)
-
 ;; Internal function to increment timestamp
 (define-private (increment-timestamp)
     (var-set global-timestamp (+ (var-get global-timestamp) u1))
